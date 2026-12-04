@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#173f35"><title>Kitchen | Order</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+</head>
+<body>
+<header class="topbar"><a class="brand" href="index.html">KITCHEN<span>.</span></a><div class="table-pill" id="tableLabel">Table —</div></header>
+<main class="page">
+  <section class="hero"><p class="eyebrow">FRESHLY MADE • MADE WITH CARE</p><h1>Good food.<br><em>Good mood.</em></h1><p>Explore our menu and order from your table.</p></section>
+  <div id="notice" class="notice hidden"></div>
+  <section><div class="section-heading"><div><p class="eyebrow">OUR MENU</p><h2>What sounds good?</h2></div><button id="cartOpen" class="cart-button">Cart <b id="cartCount">0</b></button></div>
+    <nav id="categories" class="chips"><button class="chip active" data-category="all">All</button></nav>
+    <div id="menuGrid" class="menu-grid"><div class="empty-state">Loading menu…</div></div>
+  </section>
+  <section class="call-card"><div><p class="eyebrow">NEED A HAND?</p><h2>We're here to help.</h2><p>Ask a staff member to come to your table.</p></div><button id="callStaff" class="button button-light">Call staff</button></section>
+  <section id="orderStatus" class="status-card hidden"></section>
+</main>
+<div id="cartDrawer" class="drawer hidden"><div class="drawer-panel"><div class="drawer-head"><h2>Your order</h2><button class="icon-button" id="cartClose" aria-label="Close">×</button></div><div id="cartItems"></div><div class="cart-total"><span>Total</span><strong id="cartTotal">¥0</strong></div><label class="field-label" for="orderNote">Note for the kitchen (optional)</label><textarea id="orderNote" rows="2" placeholder="e.g. No onions"></textarea><button id="placeOrder" class="button button-primary full">Place order</button><p class="tiny muted">Please pay at the counter. Thank you!</p></div></div>
+<div id="toast" class="toast" role="status"></div>
+<script src="config.js"></script><script src="app.js"></script>
+</body></html>
